@@ -15,7 +15,7 @@ Frontend se otvara na `http://localhost:5173` i očekuje backend na `http://127.
 
 Ako backend radi na drugoj adresi, kopirati `.env.example` u `.env.local` i promijeniti `VITE_API_URL`.
 
-## Ako profesor obriše generirane foldere
+## Ako se obrišu generirani folderi
 
 Ako su obrisani `node_modules`, `dist`, `.vite` ili `.vite-temp`, ne vraćaju se ručno. Dovoljno je:
 
@@ -37,8 +37,3 @@ npm run dev
 - `v-snackbar` prikazuje uspjeh ili grešku.
 - Vuetify grid koristi `v-container`, `v-row`, `v-col` te `cols`, `sm`, `md` i `lg`.
 - Dropdownovi za `trener_id`, `clan_id` i `trening_id` sprječavaju ručni unos stranih ključeva.
-
-## GitHub predaja
-
-Ovaj folder ide u poseban GitHub repozitorij, npr. `fitcentar-frontend`. Ne slati `node_modules`, `dist` ni Vite cache foldere.
-
