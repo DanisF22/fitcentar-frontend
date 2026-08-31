@@ -1,0 +1,62 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #101828;
+  background: #f4f7fb;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #f4f7fb;
+}
+
+.page-shell {
+  max-width: 1280px;
+}
+
+.page-title {
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.page-subtitle {
+  color: #667085;
+}
+
+.content-card {
+  border: 1px solid #e4e7ec;
+  border-radius: 18px !important;
+  box-shadow: 0 10px 30px rgba(16, 24, 40, 0.05) !important;
+}
+
+.metric-card {
+  min-height: 142px;
+  border: 1px solid #e4e7ec;
+  border-radius: 18px !important;
+}
+
+.metric-value {
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+.metric-label {
+  color: #667085;
+  font-size: 0.9rem;
+}
+
+.table-actions {
+  white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+  .v-container {
+    padding: 16px !important;
+  }
+
+  .page-title {
+    font-size: 1.6rem !important;
+  }
+}
+
